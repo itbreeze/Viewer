@@ -1,0 +1,27 @@
+1.테이블생성
+create table IDS_PICTURE_DRAW
+(
+    SERIAL     varchar2(30),
+    FUNCTION   varchar2(30),
+    PBS        varchar2(10),
+    TAG        varchar2(30),
+    NAME       varchar2(100),
+    CONNECTION varchar2(100),
+    PICCT      blob,
+    PICNAME    varchar2(30),
+    PICEXT     varchar2(10),
+    REGDT      varchar2(30)
+)
+
+2. SEQ_ID 시퀀스 확인
+SELECT sequence_owner, sequence_name
+FROM all_sequences;
+
+--시퀀스 없을시--
+CREATE SEQUENCE SEQ_ID
+  START WITH 1
+  INCREMENT BY 1
+  MINVALUE 1
+  MAXVALUE 999999999
+  NOCACHE
+  NOCYCLE;
